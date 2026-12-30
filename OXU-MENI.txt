@@ -1,0 +1,96 @@
+NAXÇIVAN TƏLƏBƏ ELANLARI: İSTİFADƏ TƏLİMATI
+============================================
+
+FAYLLAR
+  ayarlar.js     WhatsApp nömrəniz və şəhərlər
+  elanlar.js     bütün elanlar
+  sekiller       elan şəkilləri qovluğu
+  qaydalar.html, reklam.html   mətnini dəyişə biləcəyiniz səhifələr
+  sistem         saytın mexanizmi (toxunmayın)
+
+
+1. ƏVVƏLCƏ NÖMRƏNİZİ YAZIN
+  1) ayarlar.js faylını Notepad (Bloknot) ilə açın.
+  2) "994XXXXXXXXX" yerinə öz nömrənizi yazın: 994 ilə, + və boşluqsuz.
+     Məsələn, 050 000 00 00 belə yazılır: "994500000000"
+  3) Saxlayın (Ctrl+S). Dırnaqlar yerində qalmalıdır.
+
+
+2. SAYTI YAYIMLAYIN (bir dəfə, kompüterdə)
+  A) Faylları GitHub-a yükləyin
+  1) github.com saytında pulsuz hesab açın.
+  2) Yuxarı sağda + > New repository. Ad: naxcivan-telebe-elanlari
+     Public seçin, Create repository basın.
+  3) "uploading an existing file" linkinə basın.
+  4) ZIP-i kompüterdə açın. Qovluğun İÇİNDƏKİ hər şeyi (sekiller və sistem
+     qovluqları ilə birlikdə) səhifəyə sürükləyin. ZIP-in özünü yükləməyin.
+  5) Commit changes basın.
+
+  B) Cloudflare Pages ilə yayımlayın
+  1) dash.cloudflare.com saytında pulsuz hesab açın.
+  2) Workers & Pages > Create application > Pages > Connect to Git.
+  3) GitHub hesabınızı qoşun, naxcivan-telebe-elanlari seçin.
+  4) Framework preset: None.  Build command: exit 0
+     Build output directory: boş saxlayın (və ya / yazın).
+  5) Save and Deploy basın. Bir az sonra ünvanınız hazır olur:
+     https://....pages.dev
+  Cloudflare menyunun adlarını bəzən dəyişir. "Pages" bölməsini axtarın.
+
+  Niyə GitHub Pages yox? O da pulsuzdur, amma qaydaları kommersiya yönümlü
+  saytlara icazə vermir. Sizdə isə alqı-satqı və reklam var.
+
+
+3. YENİ ELAN ƏLAVƏ EDİN (telefonda da olar)
+  1) WhatsApp-a gələn elanı oxuyun, qaydalara uyğunluğunu yoxlayın, mesajı kopyalayın.
+  2) github.com > repository > elanlar.js > qələm işarəsi (Edit).
+  3) İlk ------ xəttinin altına mesajı yapışdırın, altına yeni ------ xətti qoyun:
+
+------
+Kateqoriya: əşya
+Başlıq: Masa lampası
+Qiymət: 10 AZN
+Şəhər: Naxçıvan
+Tarix: 24.12.2026
+WhatsApp: elan sahibinin nömrəsi
+Şəkil: lampa.jpg
+Təsvir: Az işlənib.
+------
+
+  4) Commit changes basın. Bir neçə dəqiqəyə saytda görünür.
+     Görünmürsə, səhifəni yeniləyin.
+
+  Kateqoriya yalnız bunlardan biri olur: ev, əşya, iş, yol
+  Elanın mətnində ` (tərs dırnaq) işarəsi olmamalıdır.
+
+  ŞƏKİL: GitHub-da sekiller qovluğunu açın > Add file > Upload files.
+  Faylın adı sadə olsun: lampa.jpg. Sonra elanda "Şəkil: lampa.jpg" yazın.
+  Bir neçə şəkil üçün adları vergüllə yazın (ən çox 5), birincisi
+  elanın üstündə görünür. Məsələn: Şəkil: ev1.jpg, ev2.jpg, ev3.jpg
+  Böyük-kiçik hərflər eyni olmalıdır. Şəkil yoxdursa, kateqoriyanın
+  hazır rəsmi görünür. iPhone-un HEIC şəklini əvvəl JPG-ə çevirin.
+
+  ÖNƏ ÇƏKMƏK: elana "Önə çəkilib: bəli" sətrini əlavə edin.
+  BİZNES REKLAMI: elana "Reklam: bəli" sətrini əlavə edin.
+  MAKLER: elana "Makler: bəli" sətrini əlavə edin.
+  SİLMƏK: elanın sətirlərini silin, Commit changes basın.
+  NÜMUNƏLƏR: "Nümunə: bəli" yazılan elanları real elanlar yığılanda silin.
+
+
+4. BİR ŞEY POZULSA
+  Saytda "Elanlar açılmadı" yazılırsa, elanlar.js faylında səhv var.
+  GitHub-da elanlar.js > History bölməsindən əvvəlki mətni tapıb qaytarın.
+
+
+5. QİYMƏTLƏR VƏ ÖDƏNİŞ
+  İlk elan pulsuz, sonrakılar 1 AZN. Tələbə paketi: 5 elan, 3.99 AZN, 1 ay.
+  Önə çəkmək: 2.99 AZN / həftə. Aylıq paket: 10 elan, 9.99 AZN.
+  Qiyməti dəyişəndə BÜTÜN bu fayllarda dəyişin:
+  index.html, elan-ver.html, reklam.html, qaydalar.html
+  Sayt kimin neçə elan verdiyini saymır. Cədvəl tutun:
+  nömrə, elan sayı, ödəniş, önə çəkmənin bitmə tarixi.
+  Vaxtı bitəndə "Önə çəkilib: bəli" sətrini özünüz silin.
+
+
+6. GİRİŞDƏKİ FOTO
+  "İlan dağı", müəllif Mamik i papik, lisenziya CC BY-SA 4.0.
+  Bu foto qalırsa, küncdəki müəllif yazısını silməyin.

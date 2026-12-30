@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<title>Elan ver | Naxçıvan Tələbə Elanları</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Formanı doldurun, elanınız hazır WhatsApp mesajı kimi açılsın. Elan yoxlanandan sonra sayta əlavə olunur.">
+<meta property="og:title" content="Elan ver | Naxçıvan Tələbə Elanları">
+<meta property="og:description" content="Formanı doldurun, elanınız hazır WhatsApp mesajı kimi açılsın. Elan yoxlanandan sonra sayta əlavə olunur.">
+<meta name="theme-color" content="#0a565e">
+<link rel="icon" href="sistem/nisan.svg" type="image/svg+xml">
+<link rel="stylesheet" href="sistem/dizayn.css">
+</head>
+<body>
+<header class="ust"><a class="ad" href="index.html"><img src="sistem/nisan.svg" alt="" width="36" height="36">Naxçıvan Tələbə Elanları</a>
+<nav aria-label="Əsas menyu"><a href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v6H4zM4 14h7v6H4zM14 5h6v6h-6zM14 14h6v6h-6z"/></svg>Elanlar</a><a href="elan-ver.html" aria-current=page class=ver><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Elan ver</a><a href="reklam.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 5V5l-8 5zM18 9q2 3 0 6"/></svg>Reklam ver</a><a href="qaydalar.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/></svg>Qaydalar</a></nav></header>
+<main>
+<div class="dar"><div class="pul"><svg viewBox="0 0 120 80" class="dag" aria-hidden="true"><path d="M4 78Q30 66 46 22q5-13 11-2l3 6 5-9q6-10 11 3 15 44 40 58z" fill="#f3ead2"/><path d="m60 26 5-9q6-10 11 3 15 44 40 58H84q0-20-14-32 0-12-10-20z" fill="#d6c59e"/><circle cx="51" cy="48" r="4" fill="#10282c"/><circle cx="71" cy="48" r="4" fill="#10282c"/><path d="M56 54q5 7 10 0z" fill="#c23a4b" stroke="#10282c" stroke-width="2"/><ellipse cx="43" cy="55" rx="5" ry="3" fill="#ff8f86"/><ellipse cx="79" cy="55" rx="5" ry="3" fill="#ff8f86"/></svg><div><h1>Pulsuz elan ver</h1><p>İlk elan pulsuz, sonrakı elanlar cəmi 1 AZN</p></div></div><p class="giris">Məlumatı yaz, WhatsApp-da hazır mesaj açılacaq. Elan yoxlanandan sonra sayta əlavə olunur.</p>
+<form id="elanForm" novalidate>
+<fieldset><legend>Kateqoriya</legend><div class="sec" id="fKat"></div><p class="xeta" id="xKat" hidden>Kateqoriyanı seçin.</p></fieldset>
+<div class="sahe"><label for="fBasliq">Başlıq</label><input id="fBasliq" maxlength="70" aria-describedby="xBasliq" autocomplete="off"><small>Qısa və aydın yazın, ən çox 70 işarə.</small><p class="xeta" id="xBasliq" hidden>Başlığı yazın (ən azı 5 hərf).</p></div>
+<div class="sahe" id="tekSeher"><label for="fSeher">Şəhər</label><select id="fSeher"></select></div>
+<div class="iki" id="yolSeher" hidden><div class="sahe"><label for="fHaradan">Haradan</label><select id="fHaradan"></select></div><div class="sahe"><label for="fHaraya">Haraya</label><select id="fHaraya" aria-describedby="xYol"></select></div><p class="xeta" id="xYol" hidden>Haradan və haraya eyni ola bilməz.</p></div>
+<div class="sahe"><label for="fQiymet">Qiymət</label><input id="fQiymet" maxlength="40" aria-describedby="xQiymet" autocomplete="off"><small>Məsələn: 120 AZN / ay, Pulsuz, Razılaşma ilə</small><p class="xeta" id="xQiymet" hidden>Qiyməti yazın. Dəqiq deyilsə, “Razılaşma ilə” yazın.</p></div>
+<div class="sahe"><label for="fTesvir">Təsvir</label><textarea id="fTesvir" rows="5" maxlength="600" aria-describedby="xTesvir"></textarea><small id="ipucu"></small><p class="xeta" id="xTesvir" hidden>Bir-iki cümlə ilə təsvir yazın.</p></div>
+<div class="sahe"><label for="fNomre">WhatsApp nömrən</label><input id="fNomre" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" aria-describedby="xNomre"><small>Elanın altındakı WhatsApp düyməsi bu nömrəyə yazacaq.</small><p class="xeta" id="xNomre" hidden>Nömrəni tam yazın, operator kodu ilə birlikdə.</p></div>
+<label class="qeyd" id="maklerSahe" hidden><input type="checkbox" id="fMakler"><span>Mən maklerəm<small>Elanda “Makler” nişanı görünəcək.</small></span></label>
+<label class="qeyd"><input type="checkbox" id="fSekil"><span>Şəkil də göndərəcəyəm<small>Ən çox 5 şəkil. Bu mesajın ardınca WhatsApp-da göndər.</small></span></label>
+<label class="qeyd"><input type="checkbox" id="fRazi" aria-describedby="xRazi"><span>Qaydalarla və nömrəmin saytda açıq görünməsi ilə razıyam<small><a href="qaydalar.html">Qaydaları oxu</a></small></span></label>
+<p class="xeta" id="xRazi" hidden>Davam etmək üçün razılığı işarələyin.</p>
+<button class="duyme wa" type="submit">WhatsApp-da göndər</button>
+</form>
+<section id="netice" class="netice" tabindex="-1" hidden><h2>Mesaj hazırdır</h2><p id="neticeMetn"></p><pre id="mesaj"></pre><div class="duymeler"><a class="duyme wa" id="yenidenAc" target="_blank" rel="noopener">WhatsApp-ı aç</a><button class="duyme sade" id="kopyala" type="button">Mətni kopyala</button><button class="duyme sade" id="yeniElan" type="button">Yeni elan yaz</button></div></section></div>
+</main>
+<footer><p><strong>Bu sayt müstəqildir, heç bir universitetin rəsmi saytı deyil.</strong></p>
+<p>Elanların məzmununa elanı verən şəxs cavabdehdir. <a href="qaydalar.html">Qaydaları oxu</a></p></footer>
+<dialog id="bildiris" aria-labelledby="bildirisMetn"><p id="bildirisMetn"></p><form method="dialog"><button class="duyme">Bağla</button></form></dialog>
+<script src="ayarlar.js"></script>
+
+<script src="sistem/sayt.js"></script>
+</body>
+</html>
