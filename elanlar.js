@@ -13,6 +13,15 @@ const ELANLAR = String.raw`
 # =====================================================
 
 ------
+Kateqoriya: yol
+Başlıq: Ordubada gedirəm, 2 yer var
+Qiymət: 5 AZN / nəfər
+Şəhər: Naxçıvan - Ordubad
+Tarix: 30.12.2026
+WhatsApp: 994508972887
+Şəkil: yoxdur
+Təsvir: 31 dekabr saat 12:00-da avtovağzaldan çıxıram.
+------
 Kateqoriya: ev
 Başlıq: 2 otaqlı mənzilə otaq yoldaşı axtarılır
 Qiymət: 120 AZN / ay
