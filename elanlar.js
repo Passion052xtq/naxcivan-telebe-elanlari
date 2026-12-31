@@ -19,7 +19,7 @@ Qiymət: 5 AZN / nəfər
 Şəhər: Naxçıvan - Ordubad
 Tarix: 30.12.2026
 WhatsApp: 994508972887
-Şəkil: yoxdur
+Şəkil: sinaq (2)sinaq (1)
 Təsvir: 31 dekabr saat 12:00-da avtovağzaldan çıxıram.
 ------
 Kateqoriya: ev
